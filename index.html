@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Financial Tool Comparison Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Financial Tool Comparison Generator</h1>
+    <p>Compare financial tools using AI-generated prompts</p>
+  </div>
+
+  <!-- WORKFLOW TITLE -->
+  <div class="workflow">
+    Workflow Chart / Dashboard Prompt Generator → Financial Tool Comparison Generator → Workflow Configuration → Generate Prompt → Output
+  </div>
+
+  <!-- FORM SECTION -->
+  <div class="card">
+
+    <h2>Workflow Configuration</h2>
+
+    <label>Financial Tool 1</label>
+    <input id="tool1" placeholder="SIP Calculator">
+
+    <label>Financial Tool 2</label>
+    <input id="tool2" placeholder="EMI Calculator">
+
+    <label>Target AI</label>
+    <select id="ai">
+      <option>ChatGPT</option>
+      <option>Gemini</option>
+      <option>Claude</option>
+    </select>
+
+    <label>Audience</label>
+    <select id="audience">
+      <option>Students</option>
+      <option>Beginners</option>
+      <option>Working Professionals</option>
+      <option>Investors</option>
+      <option>Business Owners</option>
+      <option>Financial Advisors</option>
+    </select>
+
+    <label>Comparison Purpose</label>
+    <select id="purpose">
+      <option>Learning</option>
+      <option>Choosing the Best Tool</option>
+      <option>Business Analysis</option>
+      <option>Investment Planning</option>
+      <option>Loan Planning</option>
+      <option>Personal Finance</option>
+    </select>
+
+    <label>Comparison Dimensions</label>
+
+    <div class="grid">
+      <label><input type="checkbox" value="Features"> Features</label>
+      <label><input type="checkbox" value="Ease of Use"> Ease of Use</label>
+      <label><input type="checkbox" value="Accuracy"> Accuracy</label>
+      <label><input type="checkbox" value="User Interface"> UI</label>
+      <label><input type="checkbox" value="Cost"> Cost</label>
+      <label><input type="checkbox" value="Pros and Cons"> Pros & Cons</label>
+      <label><input type="checkbox" value="Security"> Security</label>
+      <label><input type="checkbox" value="Platform Support"> Platform Support</label>
+      <label><input type="checkbox" value="Best Use Cases"> Use Cases</label>
+    </div>
+
+    <label>Output Style</label>
+    <select id="style">
+      <option>Simple</option>
+      <option>Professional</option>
+      <option>Detailed</option>
+      <option>Executive</option>
+    </select>
+
+    <div class="options">
+      <label><input type="checkbox" id="recommend"> Include Recommendation</label>
+      <label><input type="checkbox" id="table"> Include Comparison Table</label>
+      <label><input type="checkbox" id="latest"> Include Current Information</label>
+    </div>
+
+    <button onclick="generatePrompt()">Generate Prompt</button>
+
+  </div>
+
+  <!-- OUTPUT -->
+  <div class="card">
+    <h2>Generated Prompt</h2>
+
+    <textarea id="output" rows="12"></textarea>
+
+    <button onclick="copyPrompt()">Copy Prompt</button>
+  </div>
+
+  <!-- README -->
+  <div class="card">
+    <h2>README / Documentation</h2>
+
+    <p><b>Project Purpose:</b> This tool generates structured AI prompts for comparing financial tools.</p>
+
+    <p><b>Why these inputs?</b></p>
+    <ul>
+      <li>Tool names → comparison subjects</li>
+      <li>Audience → adjusts tone</li>
+      <li>Dimensions → customizable comparison logic</li>
+      <li>Output style → controls response depth</li>
+    </ul>
+
+    <p><b>Why this design?</b> It follows a workflow pipeline: Input → Configuration → Prompt → Output.</p>
+
+    <p><b>Sample Output:</b></p>
+    <p>
+      Compare SIP Calculator vs EMI Calculator for Beginners focusing on Features, Cost, and UI. Provide recommendation and table.
+    </p>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

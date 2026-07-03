@@ -1,0 +1,69 @@
+body {
+  font-family: Arial;
+  background: #0b1220;
+  color: white;
+  margin: 0;
+}
+
+.container {
+  width: 85%;
+  margin: auto;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  padding: 20px;
+  background: #616f8e;
+  border-radius: 10px;
+}
+
+.workflow {
+  background: #1f2937;
+  padding: 10px;
+  margin: 15px 0;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.card {
+  background: #616f8e;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.options {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 10px 15px;
+  background: #38bdf8;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  color: black;
+}
+
+button:hover {
+  background: #0ea5e9;
+}
